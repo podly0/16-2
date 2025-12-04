@@ -1,0 +1,7 @@
+C:\Users\tPalen1s\Documents\C#\ExStarts\ch16\CustomerMaintenance\CustomerMaintenance\obj\Release\net7.0-windows\CustomerMaintenance.frmAddCustomer.resources
+C:\Users\tPalen1s\Documents\C#\ExStarts\ch16\CustomerMaintenance\CustomerMaintenance\obj\Release\net7.0-windows\CustomerMaintenance.frmCustomer.resources
+C:\Users\tPalen1s\Documents\C#\ExStarts\ch16\CustomerMaintenance\CustomerMaintenance\obj\Release\net7.0-windows\CustomerMaintenance.csproj.GenerateResource.cache
+C:\Users\tPalen1s\Documents\C#\ExStarts\ch16\CustomerMaintenance\CustomerMaintenance\obj\Release\net7.0-windows\CustomerMaintenance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tPalen1s\Documents\C#\ExStarts\ch16\CustomerMaintenance\CustomerMaintenance\obj\Release\net7.0-windows\CustomerMaintenance.AssemblyInfoInputs.cache
+C:\Users\tPalen1s\Documents\C#\ExStarts\ch16\CustomerMaintenance\CustomerMaintenance\obj\Release\net7.0-windows\CustomerMaintenance.AssemblyInfo.cs
+C:\Users\tPalen1s\Documents\C#\ExStarts\ch16\CustomerMaintenance\CustomerMaintenance\obj\Release\net7.0-windows\CustomerMaintenance.csproj.CoreCompileInputs.cache
